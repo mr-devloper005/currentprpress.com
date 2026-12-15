@@ -204,11 +204,6 @@ export async function HomePageOverride() {
                   </div>
                 </div>
                 <div className="p-4">
-                  <p className="text-[11px] text-[#6b5c4c]">
-                    {post.publishedAt
-                      ? new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-                      : ''}
-                  </p>
                   <h3
                     className="mt-1 line-clamp-2 text-base font-semibold leading-snug text-[#222] sm:text-lg"
                     style={{ fontFamily: 'var(--font-display)' }}
